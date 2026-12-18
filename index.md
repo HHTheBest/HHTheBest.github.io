@@ -6,11 +6,15 @@
 
 ## Biography
 
-I am currently a first-year Ph.D candidate in the [School of Computer Science and Engineering](https://cse.sysu.edu.cn/) at [Sun Yat-sen University](https://www.sysu.edu.cn/), co-advised by Assoc. Prof. XianWei Zhang and Prof. YuTong Lu. I receive my bachelor degree in Computer Science and Technology in Sun Yat-sen University in 2023. I expect to graduate in June 2028.
+I am currently a first-year Ph.D candidate in the [School of Computer Science and Engineering](https://cse.sysu.edu.cn/) at [Sun Yat-sen University](https://www.sysu.edu.cn/), co-advised by Assoc. Prof. XianWei Zhang and Prof. YuTong Lu. I receive my bachelor degree in Computer Science and Technology in Sun Yat-sen University in 2023. I expect to graduate in Dec 2028.
 
 My research interest is designing high performance kernels for matrix computation units. (e.g. Scalable Matrix Extensions) My research works have been accepted in top-tier conferences (MICRO/SC/PPoPP/DATE/Euro-Par) and journals (TPDS). I have received the **best paper award** in DATE 2026 as the co-first author.
 
 ## Awards & Scholarships
+- **Academic star in Sun Yat-sen University**, Dec 2026
+- **NSFC Special Fund for Ph.D. Students**, Dec 2026
+- **CAST Young Elite Scientists Sponsorship Program for Ph.D. Students**, Oct 2026
+- **Presidential Fellowship**, Sept 2026
 - **Tencent Scholarship (Top Prize)**, Dec 2024
 - **Silver Prize (Second Place)**, ASC24, Apr 2024 (Coach)
 - **CCF Elite Collegiate Award**, Oct 2023
